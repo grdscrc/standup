@@ -1,1 +1,3 @@
 node_modules/
+# compiled locally by `npm run css`; GitHub Pages builds it from css/style.scss
+css/style.css
