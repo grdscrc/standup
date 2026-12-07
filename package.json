@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "description": "Stand-upper Simulator",
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "css": "npx --yes sass --no-source-map _sass/stand-upper.scss css/style.css"
   }
 }
