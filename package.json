@@ -1,0 +1,9 @@
+{
+  "name": "standup",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Stand-upper Simulator",
+  "scripts": {
+    "test": "node --test"
+  }
+}

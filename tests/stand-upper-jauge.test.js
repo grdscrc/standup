@@ -1,6 +1,6 @@
 const { test, describe } = require('node:test');
 const assert = require('node:assert/strict');
-const { gaugeNote, pauseOf, newZones, gaugeResult, joinPunches } = require('../assets/stand-upper-simulator/jauge.js');
+const { gaugeNote, pauseOf, newZones, gaugeResult, joinPunches } = require('../js/jauge.js');
 
 describe('gaugeNote', () => {
   test('is perfect at the centre of the zone and decreases with distance', () => {

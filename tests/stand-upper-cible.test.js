@@ -1,6 +1,6 @@
 const { test, describe } = require('node:test');
 const assert = require('node:assert/strict');
-const { THROWS, START, segDist, placeItems, aimDir, targetOutcome } = require('../assets/stand-upper-simulator/cible.js');
+const { THROWS, START, segDist, placeItems, aimDir, targetOutcome } = require('../js/cible.js');
 
 const seeded = (seed) => () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646;
 

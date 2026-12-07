@@ -195,7 +195,7 @@ function choose(dir){
   setTimeout(()=>{ S.phase="game"; const g=$("game"); S.cleanup=GAMES[dir](g,{lvl,speed,word,rh},finish); },700);
 }
 
-/* ---------- Mini-jeux : un fichier par angle dans assets/stand-upper-simulator/, chacun appelle done(note 0..1, détail) ---------- */
+/* ---------- Mini-jeux : un fichier par angle dans js/, chacun appelle done(note 0..1, détail) ---------- */
 const GAMES={};
 // garde des proportions fixes (largeur/hauteur) quelle que soit la taille d'écran
 function fitCanvas(cv,ratio){ const W0=cv.clientWidth,H0=cv.clientHeight; let w=W0,h=w/ratio; if(h>H0){ h=H0; w=h*ratio; }
@@ -240,7 +240,7 @@ const plain=h=>h.replace(/<br\s*\/?>/g," / ").replace(/<[^>]+>/g,"").replace(/\s
 // texte du set à partager : titre, réactions et punchs
 function setText(rank){
   const lines=S.punches.map((p,i)=>`${i+1}. ${KEMO[p.k]} ${p.punch?plain(p.punch):"…"}`);
-  return `🎤 Mon set au ${S.pub.name} : ${rank}\n${S.results.map(k=>KEMO[k]).join("")}\n\n${lines.join("\n")}\n\nStand-upper Simulator : https://grdscrc.github.io/stand-upper-simulator.html`;
+  return `🎤 Mon set au ${S.pub.name} : ${rank}\n${S.results.map(k=>KEMO[k]).join("")}\n\n${lines.join("\n")}\n\nStand-upper Simulator : https://grdscrc.github.io/standup/`;
 }
 async function shareSet(rank){
   const text=setText(rank), msg=$("shared");
