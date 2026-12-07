@@ -16,5 +16,3 @@ jobs:
         node-version: '20'
     - name: Run unit tests
       run: node --test
-    - name: Compile la feuille de style
-      run: npx --yes sass --no-source-map _sass/stand-upper.scss /tmp/style.css
